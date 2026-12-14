@@ -1,0 +1,31 @@
+# 构建产物
+[Bb]in/
+[Oo]bj/
+Android/build/
+*.idsig
+
+# Android 构建工具链（约 420MB，按 README 自行下载）
+.build/
+
+# 签名材料与口令：绝不进仓库
+Android/keystore/
+*.jks
+*.keystore
+*.p12
+*.pfx
+pass.txt
+
+# 运行时本地配置 / 日志（含本机 IP、窗口位置）
+bagdrop.config.json
+*.log
+
+# 编辑器 / 系统
+.vs/
+.idea/
+*.user
+*.suo
+Thumbs.db
+.DS_Store
+
+# WorkBuddy 本地工作记录
+.workbuddy/
